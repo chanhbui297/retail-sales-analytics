@@ -1,0 +1,80 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+~$*
+
+# Local development instructions and operating-system files
+AGENTS.md
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.temp
+*.swp
+
+# Power BI generated caches, local settings and recovery files
+**/.pbi/
+*.abf
+*.pbip.lock
+*.pbix.lock
+*.pbit.lock
+**/AutoRecovery/
+**/TempSaves/
+
+# Development artifacts are archived outside this repository
+dashboard/backups/
+
+# Other local environments and caches
+[Vv][Ee][Nn][Vv]/
+[Ee][Nn][Vv]/
+.env/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and private authentication material
+.env.*
+.netrc
+_netrc
+.aws/
+.azure/
+.ssh/
+auth.json
+credentials*.json
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Temporary working directories and editor files
+[Tt][Ee][Mm][Pp]/
+[Tt][Mm][Pp]/
+*.swx
+*.orig
+*.rej

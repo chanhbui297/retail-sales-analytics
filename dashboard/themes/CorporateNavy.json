@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "name": "CorporateNavy-5b11b8bf.json",
+  "dataColors": [
+    "#3979CF",
+    "#94A3B8",
+    "#142D4E",
+    "#16805B",
+    "#C05252"
+  ],
+  "good": "#16805B",
+  "bad": "#C05252",
+  "neutral": "#94A3B8",
+  "background": "#FFFFFF",
+  "foreground": "#142D4E",
+  "tableAccent": "#3979CF",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#142D4E",
+      "fontSize": 14
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#142D4E",
+      "fontSize": 12
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#142D4E",
+      "fontSize": 11
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#142D4E",
+      "fontSize": 25
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontColor": {
+              "solid": {
+                "color": "#142D4E"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DFE8F5"
+              }
+            },
+            "radius": 10,
+            "width": 1
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
